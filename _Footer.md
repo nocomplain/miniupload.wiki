@@ -1,9 +1,9 @@
-`<input type="file" style="display:none" id="upload" />`
-`<input type="button" onclick="upload()" />`
+1. `<input type="file" style="display:none" id="upload" />`
+2. `<input type="button" onclick="upload()" />`
 
-`<script>`
-`funtion upload(){`
-`$("#upload").trigger("click").miniupload({url:""},function(data){`
-`});`
-`}`
-`</script>`
+3. `<script>`
+4. `funtion upload(){`
+5. `$("#upload").trigger("click").miniupload({url:""},function(data){`
+6. `});`
+7. `}`
+8. `</script>`
